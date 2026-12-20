@@ -1,0 +1,13 @@
+.qa/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+data/
+*.sqlite*
+*.db*
+*.log
+node_modules/
+playwright-report/
+test-results/
